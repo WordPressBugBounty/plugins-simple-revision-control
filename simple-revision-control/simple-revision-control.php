@@ -4,14 +4,14 @@
  *
  * @package           simple-revision-control
  * @author            Marcin Pietrzak
- * @copyright         2013-2025 Marcin Pietrzak (marcin@iworks.pl)
+ * @copyright         2013-2026 Marcin Pietrzak (marcin@iworks.pl)
  * @license           GPL-3.0-or-later
  *
  * @wordpress-plugin
  * Plugin Name:       Simple Revision Control
  * Plugin URI:        http://iworks.pl/en/plugins/simple-revision-control/
  * Description:       Simple Revision Control is a plugin which gives the user simple control over the Revision functionality.
- * Version:           2.2.4
+ * Version:           2.2.5
  * Requires at least: 6.0
  * Requires PHP:      8.0
  * Author:            Marcin Pietrzak
@@ -38,7 +38,7 @@ defined( 'ABSPATH' ) || exit; // Exit if accessed directly
 /**
  * static options
  */
-define( 'SIMPLE_REVISION_CONTROL_VERSION', '2.2.4' );
+define( 'SIMPLE_REVISION_CONTROL_VERSION', '2.2.5' );
 define( 'SIMPLE_REVISION_CONTROL_PREFIX', 'simple_revision_control_' );
 
 // require_once dirname(__FILE__).'/includes/common.php';
