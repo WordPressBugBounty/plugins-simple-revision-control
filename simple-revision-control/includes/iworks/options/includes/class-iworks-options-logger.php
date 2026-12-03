@@ -185,7 +185,7 @@ class iworks_options_logger {
                         $data,
                         array(
                             'plugin_name' => 'simple-revision-control',
-                            'plugin_version' => '2.2.5',
+                            'plugin_version' => '2.3.0',
                             'plugin_url' => 'PLUGIN_URL',
                             'plugin_author' => sprintf( '<a href="%s">%s</a>', esc_url( 'AUTHOR_URL' ), esc_html( 'Marcin Pietrzak' ) ),
                         )

@@ -3,8 +3,8 @@ Contributors: iworks
 Donate link: https://ko-fi.com/iworks?utm_source=simple-revision-control&utm_medium=readme-donate
 Tags: custom post type, page, post, revision, revisions
 Requires at least: 6.0
-Tested up to: 7.0
-Stable tag: 2.2.5
+Tested up to: 7.1
+Stable tag: 2.3.0
 Requires PHP: 8.0
 License: GPLv3 or later
 
@@ -59,6 +59,22 @@ You can set up a number of revisions by post type. Setting in `wp-config.php` fi
 
 == Changelog ==
 
+= 2.3.0 (2026-12-02) =
+* The build system has been migrated from Grunt to Bun.
+* The "Tested up to" value has been updated to WordPress 7.1.
+* Security hardening: added a capability check to the AJAX revisions-deletion handler and an ABSPATH guard in `etc/options.php`.
+* All translations output is now escaped (buttons, JSON error messages, post-type labels).
+* Replaced `filter_input()` with the WordPress-canonical `$_POST`/`$_GET` handling (sanitize + `wp_unslash()`), adding a PHPUnit suite covering settings tampering and security-gate bridging (25 tests).
+* Removed the unused CSS build step — the plugin ships no SCSS/CSS sources.
+* Renamed the bootstrap globals/function (`simple_revision_control_load()`, `simple_revision_control_get_options()`) to comply with the WordPress prefix conventions (Plugin Check warnings).
+* The GitHub release ZIP now always contains compiled `.mo` translation files.
+* New: revision age limit — per post type you can now choose to keep revisions only for a limited time (7/30/90/180/365 days). Expired revisions are removed by a daily background task.
+* New: "Respect WP_POST_REVISIONS" option (Info & Tools) — when enabled, post types in "Unlimited revisions" mode use the `WP_POST_REVISIONS` value from `wp-config.php` instead of forcing unlimited. Default: off (plugin overrides the constant, as before).
+* New: notice on the settings page when the `WP_POST_REVISIONS` constant actually limits revisions — it shows the current value, whether the plugin respects or overrides it, and marks the "settings not available" state as an error when the constant is `false`.
+* The utilization table (Info & Tools) now always shows all three columns — empty Info/Actions cells display "—".
+* The options page is now grouped by post type, with CPT sections listed before the "Info & Tools" tab (now the last tab).
+* Per-post-type "Mode" and "number of revisions" settings are disabled on the options page while "Respect WP_POST_REVISIONS" is on.
+
 = 2.2.5 - 2026-07-17 =
 * **Dependencies**: Updated the [iWorks Options](https://github.com/iworks/wordpress-options-class) module to version 3.1.1 and the [iWorks Rate](https://github.com/iworks/iworks-rate) module to version 2.3.2.
 
@@ -83,53 +99,7 @@ You can set up a number of revisions by post type. Setting in `wp-config.php` fi
 * Updated the [iWorks Rate](https://github.com/iworks/iworks-rate) module to version 2.1.6.
 * Updated the [iWorks Options](https://github.com/iworks/wordpress-options-class) module to version 2.9.1.
 
-= 2.1.3 (2023-11-20) =
-* Updated the [iWorks Rate](https://github.com/iworks/iworks-rate) module to version 2.1.3.
-* Updated the [iWorks Options](https://github.com/iworks/wordpress-options-class) module to version 2.8.8.
-
-= 2.1.2 (2022-04-07) =
-* Fixed settings link on plugins page. Props for [tanohex](https://wordpress.org/support/users/tanohex/).
-
-= 2.1.1 (2022-03-29) =
-* Fixed warning on settings screen. Props for [tanohex](https://wordpress.org/support/users/tanohex/).
-
-= 2.1.0 (2022-03-01) =
-* Added ability to remove revisions - depend on configuration.
-* Added ability to turn on revisions for post types without revisions.
-* Added filter `iworks_plugin_get_options` to allow to change plugin base configuration.
-* Improved UX on configuration screen.
-* Updated the [iWorks Options](https://github.com/iworks/wordpress-options-class) module to version 2.8.1.
-* Updated the [iWorks Rate](https://github.com/iworks/iworks-rate) module to version 2.1.0.
-
-= 2.0.0 (2022-02-02) =
-- Refactored whole plugin.
-* Updated the [iWorks Options](https://github.com/iworks/wordpress-options-class) module to version 2.8.0.
-* Updated the [iWorks Rate](https://github.com/iworks/iworks-rate) module to version 2.0.6.
-
-= 1.3.4 (2021-06-16) =
-* Updated the [iWorks Options](https://github.com/iworks/wordpress-options-class) module to version 2.6.9.
-
-= 1.3.3 (2017-05-19) =
-* Fixed translation incompatibility.
-
-= 1.3.2 (2017-04-27) =
-* Fixed class name error.
-
-= 1.3.1 (2017-04-27) =
-* Fixed localization.
-* Upgraded iworks_options() class to 2.6.0.
-
-= 1.3 (2015-03-25)=
-* IMPROVEMENT: Added Swedish translation, created by Peter from WP Daily Themes
-
-= 1.2 =
-* CHECK: compatibility with WordPress 3.7
-
-= 1.1 =
-* IMPROVEMENT: added revision control to custom post types
-
-= 1.0 =
-* INIT: first revision
+Older changelog entries are available in [CHANGELOG.md](https://github.com/iworks/simple-revision-control/blob/main/CHANGELOG.md).
 
 == Upgrade Notice ==
 

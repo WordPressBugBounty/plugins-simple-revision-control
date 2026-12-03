@@ -1,96 +1,176 @@
-# Copyright (C) 2026 Marcin Pietrzak
+# Copyright (C) 2026 AUTHOR_NAME
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: 2.2.5\n"
-"Report-Msgid-Bugs-To: http://iworks.pl\n"
-"POT-Creation-Date: 2026-07-17 07:39:16+00:00\n"
+"Project-Id-Version: Simple Revision Control PLUGIN_VERSION\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-revision-control\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Marcin Pietrzak <marcin@iworks.pl>\n"
-"Language-Team: iWorks <support@iworks.pl>\n"
-"Language: en\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Country: United States\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: "
-"__;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_"
-"attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
-"X-Poedit-Basepath: ../\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-Bookmarks: \n"
-"X-Textdomain-Support: yes\n"
-"X-Generator: grunt-wp-i18n 1.0.3\n"
+"POT-Creation-Date: 2026-12-02T08:25:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
 
-#: etc/options.php:12
+#. Plugin Name of the plugin
+#: simple-revision-control.php
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:929
+msgid "Simple Revision Control"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: simple-revision-control.php
+msgid "PLUGIN_URI"
+msgstr ""
+
+#. Description of the plugin
+#: simple-revision-control.php
+msgid "PLUGIN_DESCRIPTION"
+msgstr ""
+
+#. Author of the plugin
+#: simple-revision-control.php
+msgid "AUTHOR_NAME"
+msgstr ""
+
+#. Author URI of the plugin
+#: simple-revision-control.php
+msgid "AUTHOR_URI"
+msgstr ""
+
+#: etc/options.php:16
 msgid "Revisions configuration"
 msgstr ""
 
-#: etc/options.php:13 etc/options.php:22
+#: etc/options.php:17
 msgid "Revisions"
 msgstr ""
 
-#: etc/options.php:27
+#: etc/options.php:26
 msgid "Post"
 msgstr ""
 
-#: etc/options.php:31 etc/options.php:58
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:182
+#: etc/options.php:31
+#: etc/options.php:79
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:392
+msgid "Mode"
+msgstr ""
+
+#: etc/options.php:35
+#: etc/options.php:83
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:396
 msgid "Unlimited revisions"
 msgstr ""
 
-#: etc/options.php:34 etc/options.php:61
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:185
+#: etc/options.php:38
+#: etc/options.php:86
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:399
 msgid "No revisions"
 msgstr ""
 
-#: etc/options.php:37 etc/options.php:64
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:188
+#: etc/options.php:41
+#: etc/options.php:89
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:402
 msgid "Custom number of revisions"
 msgstr ""
 
-#: etc/options.php:54
+#: etc/options.php:59
+#: etc/options.php:107
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:420
+msgid "Keep revisions for"
+msgstr ""
+
+#: etc/options.php:62
+#: etc/options.php:110
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:423
+msgid "Forever (no age limit)"
+msgstr ""
+
+#: etc/options.php:63
+#: etc/options.php:111
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:424
+msgid "7 days"
+msgstr ""
+
+#: etc/options.php:64
+#: etc/options.php:112
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:425
+msgid "30 days"
+msgstr ""
+
+#: etc/options.php:65
+#: etc/options.php:113
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:426
+msgid "90 days"
+msgstr ""
+
+#: etc/options.php:66
+#: etc/options.php:114
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:427
+msgid "180 days"
+msgstr ""
+
+#: etc/options.php:67
+#: etc/options.php:115
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:428
+msgid "1 year"
+msgstr ""
+
+#: etc/options.php:74
 msgid "Page"
 msgstr ""
 
-#: etc/options.php:80
+#: etc/options.php:122
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:449
 msgid "Info & Tools"
 msgstr ""
 
-#: etc/options.php:84
+#: etc/options.php:127
 msgid "Data"
 msgstr ""
 
-#: etc/options.php:90 etc/options.php:129
+#: etc/options.php:136
+msgid "Respect WP_POST_REVISIONS"
+msgstr ""
+
+#: etc/options.php:143
+#: etc/options.php:195
 msgid "We are waiting for your message"
 msgstr ""
 
-#: etc/options.php:96
+#: etc/options.php:149
 msgid "I love what I do!"
 msgstr ""
 
-#: etc/options.php:113
+#: etc/options.php:179
 msgid "Below are some links to help spread this plugin to other users"
 msgstr ""
 
-#: etc/options.php:115
+#: etc/options.php:181
 msgid "Give it a five stars on WordPress.org"
 msgstr ""
 
-#: etc/options.php:116
+#: etc/options.php:182
+msgctxt "plugin home page on WordPress.org"
+msgid "https://wordpress.org/plugins/simple-revision-control/"
+msgstr ""
+
+#: etc/options.php:182
 msgid "Link to it so others can easily find it"
 msgstr ""
 
-#: etc/options.php:131
+#: etc/options.php:197
+msgctxt "link to support forum on WordPress.org"
+msgid "https://wordpress.org/support/plugin/simple-revision-control/"
+msgstr ""
+
+#: etc/options.php:197
 msgid "WordPress Help Forum"
 msgstr ""
 
 #: includes/iworks/options/includes/class-iworks-options-logger.php:99
-msgid ""
-"Option \"{option_name}\" has been updated. From \"{old_value}\" to "
-"\"{new_value}\"."
+msgid "Option \"{option_name}\" has been updated. From \"{old_value}\" to \"{new_value}\"."
 msgstr ""
 
 #: includes/iworks/options/options.php:247
@@ -143,7 +223,7 @@ msgid "Failed Security Check"
 msgstr ""
 
 #: includes/iworks/rate/rate.php:159
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:133
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:224
 msgid "Settings"
 msgstr ""
 
@@ -152,20 +232,35 @@ msgstr ""
 msgid "Provide us a coffee"
 msgstr ""
 
-#: includes/iworks/rate/rate.php:626
 #. translators: %s: plugin id
+#: includes/iworks/rate/rate.php:626
+#, php-format
 msgid "There is no plugin with id: %s."
 msgstr ""
 
-#: includes/iworks/rate/rate.php:800
+#. translators: %s: plugin slug
+#: includes/iworks/rate/rate.php:649
+#, php-format
+msgctxt "plugins home"
+msgid "https://wordpress.org/plugins/%s"
+msgstr ""
+
+#. translators: %s: plugin slug
+#: includes/iworks/rate/rate.php:656
+#, php-format
+msgctxt "plugins support home"
+msgid "https://wordpress.org/support/plugin/%s"
+msgstr ""
+
+#: includes/iworks/rate/rate.php:801
 msgid "OpenGraph"
 msgstr ""
 
-#: includes/iworks/rate/rate.php:816
+#: includes/iworks/rate/rate.php:817
 msgid "OG — Better Share on Social Media"
 msgstr ""
 
-#: includes/iworks/rate/rate.php:817
+#: includes/iworks/rate/rate.php:818
 msgid "https://wordpress.org/plugins/og/"
 msgstr ""
 
@@ -175,20 +270,12 @@ msgid "🎉 Happy Anniversary! 🎉"
 msgstr ""
 
 #: includes/iworks/rate/templates/happy-anniversary/anniversary.php:21
-msgid ""
-"Wow, it’s already been a whole year since you’ve been using our "
-"plugin—thank you so much for being part of our journey! We truly appreciate "
-"your support and hope the plugin has made your work easier and more "
-"enjoyable."
+msgid "Wow, it’s already been a whole year since you’ve been using our plugin—thank you so much for being part of our journey! We truly appreciate your support and hope the plugin has made your work easier and more enjoyable."
 msgstr ""
 
 #: includes/iworks/rate/templates/happy-anniversary/anniversary.php:22
 #: includes/iworks/rate/templates/happy-anniversary/first-year.php:24
-msgid ""
-"If you’ve found our plugin helpful and would like to support its continued "
-"development, we’d be incredibly grateful if you’d consider buying us a "
-"coffee. Every little bit helps us keep improving and adding new features "
-"for awesome users like you!"
+msgid "If you’ve found our plugin helpful and would like to support its continued development, we’d be incredibly grateful if you’d consider buying us a coffee. Every little bit helps us keep improving and adding new features for awesome users like you!"
 msgstr ""
 
 #: includes/iworks/rate/templates/happy-anniversary/anniversary.php:23
@@ -217,39 +304,33 @@ msgid "Plugin Author"
 msgstr ""
 
 #: includes/iworks/rate/templates/happy-anniversary/first-year.php:23
-msgid ""
-"Wow, it’s already been a whole year since you started using our "
-"plugin—thank you so much for being part of our journey! We hope it’s made "
-"your work easier and more enjoyable."
+msgid "Wow, it’s already been a whole year since you started using our plugin—thank you so much for being part of our journey! We hope it’s made your work easier and more enjoyable."
 msgstr ""
 
 #: includes/iworks/rate/templates/plugins/og.php:4
 msgid "Would you like to boost your website sharing abilities?"
 msgstr ""
 
-#: includes/iworks/rate/templates/plugins/og.php:9
 #. translators: %s is a plugin name with url
+#: includes/iworks/rate/templates/plugins/og.php:9
+#, php-format
 msgid "Don't wait, install plugin %s!"
 msgstr ""
 
 #: includes/iworks/rate/templates/plugins/og.php:20
-#. translators: %s is a plugin wp home name, %s plugin name
 msgid "Install"
 msgstr ""
 
-#: includes/iworks/rate/templates/thanks.php:23
 #. translators: %s is a plugin name wrapped by strong html tag
+#: includes/iworks/rate/templates/thanks.php:23
+#, php-format
 msgid "Thank you for using our plugin %s!"
 msgstr ""
 
-#: includes/iworks/rate/templates/thanks.php:31
 #. translators: %1$s: open anchor tag, %2$s: close anchor tag
-msgid ""
-"Please let us know what you think about our plugin. It is important that we "
-"can develop this tool. Thank you for all the ratings, reviews and donates. "
-"If you have a technical problem, please before you add a review %1$scheck "
-"our FAQ%2$s or contact us if you did not find help there. We will try to "
-"help you!"
+#: includes/iworks/rate/templates/thanks.php:31
+#, php-format
+msgid "Please let us know what you think about our plugin. It is important that we can develop this tool. Thank you for all the ratings, reviews and donates. If you have a technical problem, please before you add a review %1$scheck our FAQ%2$s or contact us if you did not find help there. We will try to help you!"
 msgstr ""
 
 #: includes/iworks/rate/templates/thanks.php:35
@@ -267,15 +348,11 @@ msgid "I added review, do not show again"
 msgstr ""
 
 #: includes/iworks/rate/templates/widgets/donate.php:2
-msgid ""
-"However, working on plugins and technical support requires many hours of "
-"work. If you want to appreciate it, you can provide me a coffee."
+msgid "However, working on plugins and technical support requires many hours of work. If you want to appreciate it, you can provide me a coffee."
 msgstr ""
 
 #: includes/iworks/rate/templates/widgets/donate.php:3
-msgid ""
-"If every plugin user did it, I could devote myself fully to working on this "
-"plugin. Thanks everyone!"
+msgid "If every plugin user did it, I could devote myself fully to working on this plugin. Thanks everyone!"
 msgstr ""
 
 #: includes/iworks/rate/templates/widgets/donate.php:4
@@ -283,147 +360,131 @@ msgid "Provide me a coffee"
 msgstr ""
 
 #: includes/iworks/rate/templates/widgets/support.php:4
-msgid ""
-"Do you have a technical problem? Please contact us. We will be happy to "
-"help you. Or maybe you have an idea for a new feature? Please let us know "
-"about it by filling the support form. We will try to add it!"
+msgid "Do you have a technical problem? Please contact us. We will be happy to help you. Or maybe you have an idea for a new feature? Please let us know about it by filling the support form. We will try to add it!"
 msgstr ""
 
+#. translators: %1$s: open anchor tag, %2$s: close anchor tag, %3$s: open anchor tag, %4$s: close anchor tag
 #: includes/iworks/rate/templates/widgets/support.php:11
-#. translators: %1$s: open anchor tag, %2$s: close anchor tag, %3$s: open
-#. anchor tag, %4$s: close anchor tag
-msgid ""
-"Please %1$scheck our FAQ%2$s before adding a thread with technical problem. "
-"If you do not find help there, %3$scheck support forum%4$s for similar "
-"problems."
+#, php-format
+msgid "Please %1$scheck our FAQ%2$s before adding a thread with technical problem. If you do not find help there, %3$scheck support forum%4$s for similar problems."
 msgstr ""
 
 #: includes/iworks/rate/templates/widgets/support.php:26
-msgid ""
-"Do you like our plugin? Could you rate him? Please let us know what you "
-"think about our plugin. It is important that we can develop this tool. "
-"Thank you for all the ratings, reviews and donates."
+msgid "Do you like our plugin? Could you rate him? Please let us know what you think about our plugin. It is important that we can develop this tool. Thank you for all the ratings, reviews and donates."
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:279
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:272
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:332
+msgid "false — revisions are disabled site-wide"
+msgstr ""
+
+#. translators: %d: value of the WP_POST_REVISIONS constant
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:275
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:335
+#, php-format
+msgid "limited to %d revisions"
+msgstr ""
+
+#. translators: %s: current value of the WP_POST_REVISIONS constant
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:281
+#, php-format
+msgid "The WP_POST_REVISIONS constant is defined in wp-config.php (currently %s). The \"Respect WP_POST_REVISIONS\" option <strong>is enabled</strong>, so this value is used and the plugin's revision number settings are not applied."
+msgstr ""
+
+#. translators: %s: current value of the WP_POST_REVISIONS constant
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:290
+#, php-format
+msgid "The WP_POST_REVISIONS constant is defined in wp-config.php (currently %s), and the \"Respect WP_POST_REVISIONS\" option <strong>is disabled</strong>, so the plugin overrides this setting — the plugin's revision settings apply instead."
+msgstr ""
+
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:302
+msgid "Settings of post types revisions is not available."
+msgstr ""
+
+#. translators: %s: current value of the WP_POST_REVISIONS constant
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:340
+#, php-format
+msgid "Defined in wp-config.php, currently %s. When enabled, post types in \"Unlimited revisions\" mode use this value instead of unlimited."
+msgstr ""
+
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:530
 msgid "Post type name"
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:280
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:531
 msgid "Info"
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:281
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:532
 msgid "Actions"
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:295
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:554
 msgid "This post type does not supports revisions."
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:303
 #. translators: %d number of entries
-msgid ""
-"This post type does not supports revisions, but there is %d entry with "
-"revisions."
-msgid_plural ""
-"This post type does not supports revisions, but there are %d entries with "
-"revisions."
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:562
+#, php-format
+msgid "This post type does not supports revisions, but there is %d entry with revisions."
+msgid_plural "This post type does not supports revisions, but there are %d entries with revisions."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:317
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:352
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:475
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:478
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:576
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:611
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:741
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:744
 msgid "Delete revisions"
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:328
 #. translators: %1$s number of revisions, %2$s number of entries
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:587
+#, php-format
 msgid "There is %2$s with more than %1$d revision."
 msgid_plural "There is %2$s with more than %1$d revisions."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:337
 #. translators: %1$s number of entries
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:596
+#, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:360
 #. translators: %1$s number of revisions
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:619
+#, php-format
 msgid "There is no entries with more than %1$d revision."
 msgid_plural "There is no entries with more than %1$d revisions."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:375
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:634
 msgid "There is no limit for this post type."
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:510
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:537
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:779
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:806
 msgid "Something went wrong!"
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:620
 #. translators: %1$s number of deleted revisions
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:894
+#, php-format
 msgid "All revisions of \"%1$s\" was successful deleted."
 msgstr ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:623
-#. translators: %1$s number of all revisions, %2$d - numnber of deleted
-#. revisions
+#. translators: %1$s number of all revisions, %2$d - numnber of deleted revisions
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:897
+#, php-format
 msgid "%2$d revision of \"%1$s\" was successful deleted"
 msgid_plural "%2$d revisions of \"%1$s\" was successful deleted"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/iworks/simple-revision-control/class-simple-revision-control.php:630
+#: includes/iworks/simple-revision-control/class-simple-revision-control.php:904
 msgid "Unknown"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-msgid "Simple Revision Control"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-msgid "http://iworks.pl/en/plugins/simple-revision-control/"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid "Simple Revision Control is a plugin which gives the user simple control over the Revision functionality."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Marcin Pietrzak"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "http://iworks.pl/"
-msgstr ""
-
-#: etc/options.php:116
-msgctxt "plugin home page on WordPress.org"
-msgid "https://wordpress.org/plugins/simple-revision-control/"
-msgstr ""
-
-#: etc/options.php:131
-msgctxt "link to support forum on WordPress.org"
-msgid "https://wordpress.org/support/plugin/simple-revision-control/"
-msgstr ""
-
-#: includes/iworks/rate/rate.php:649
-#. translators: %s: plugin slug
-msgctxt "plugins home"
-msgid "https://wordpress.org/plugins/%s"
-msgstr ""
-
-#: includes/iworks/rate/rate.php:656
-#. translators: %s: plugin slug
-msgctxt "plugins support home"
-msgid "https://wordpress.org/support/plugin/%s"
 msgstr ""

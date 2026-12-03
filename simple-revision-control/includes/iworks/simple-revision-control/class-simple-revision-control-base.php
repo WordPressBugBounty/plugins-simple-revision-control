@@ -41,7 +41,7 @@ abstract class iWorks_Simple_Revision_Control_Base {
 	/**
 	 * Plugin version
 	 */
-	protected $version = '2.2.5';
+	protected $version = '2.3.0';
 
 	/**
 	 * debug
@@ -66,7 +66,7 @@ abstract class iWorks_Simple_Revision_Control_Base {
 		/**
 		 * global option object
 		 */
-		$this->options = get_simple_revision_control_options();
+		$this->options = simple_revision_control_get_options();
 	}
 
 }

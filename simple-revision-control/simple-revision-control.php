@@ -11,7 +11,7 @@
  * Plugin Name:       Simple Revision Control
  * Plugin URI:        http://iworks.pl/en/plugins/simple-revision-control/
  * Description:       Simple Revision Control is a plugin which gives the user simple control over the Revision functionality.
- * Version:           2.2.5
+ * Version:           2.3.0
  * Requires at least: 6.0
  * Requires PHP:      8.0
  * Author:            Marcin Pietrzak
@@ -38,52 +38,57 @@ defined( 'ABSPATH' ) || exit; // Exit if accessed directly
 /**
  * static options
  */
-define( 'SIMPLE_REVISION_CONTROL_VERSION', '2.2.5' );
+define( 'SIMPLE_REVISION_CONTROL_VERSION', '2.3.0' );
 define( 'SIMPLE_REVISION_CONTROL_PREFIX', 'simple_revision_control_' );
 
 // require_once dirname(__FILE__).'/includes/common.php';
 
 /**
- * static options
- */
-$base     = dirname( __FILE__ );
-$includes = $base . '/includes';
-
-/**
- * get plugin settings
+ * Load the plugin: includes, options singleton and the main class.
  *
- * @since 1.0.1
+ * Wrapped in a function so the bootstrap never leaks unprefixed
+ * variables into the global scope (Plugin Check: PrefixAllGlobals).
+ *
+ * @since 2.3.0
  */
-include_once $base . '/etc/options.php';
+function simple_revision_control_load() {
+	$base = dirname( __FILE__ );
 
-/**
- * @since 1.0.6
- */
-if ( ! class_exists( 'iworks_options' ) ) {
-	include_once $includes . '/iworks/options/options.php';
+	/**
+	 * get plugin settings
+	 *
+	 * @since 1.0.1
+	 */
+	include_once $base . '/etc/options.php';
+
+	/**
+	 * @since 1.0.6
+	 */
+	if ( ! class_exists( 'iworks_options' ) ) {
+		include_once $base . '/includes/iworks/options/options.php';
+	}
+
+	/**
+	 * load
+	 */
+	require_once $base . '/includes/iworks/simple-revision-control/class-simple-revision-control.php';
+
+	/**
+	 * run
+	 */
+	new iWorks_Simple_Revision_Control;
 }
 
-/**
- * load
- */
-require_once $includes . '/iworks/simple-revision-control/class-simple-revision-control.php';
+simple_revision_control_load();
 
 /**
- * run
- */
-new iWorks_Simple_Revision_Control;
-
-
-/**
- * load options
+ * Load options
  *
- * since 2.6.8
+ * @since 2.6.8
  *
+ * @return iworks_options The shared options instance.
  */
-global $simple_revision_control_options;
-$simple_revision_control_options = null;
-
-function get_simple_revision_control_options() {
+function simple_revision_control_get_options() {
 	global $simple_revision_control_options;
 	if ( is_object( $simple_revision_control_options ) ) {
 		return $simple_revision_control_options;
